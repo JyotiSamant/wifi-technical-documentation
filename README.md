@@ -1,22 +1,36 @@
 # Wi-Fi Technical Documentation
 
-A technical knowledge repository covering wireless networking, WLAN fundamentals, IEEE 802.11 standards, Wi-Fi technologies, and wireless testing concepts.
+A structured technical documentation project covering networking fundamentals, Wireless LAN (WLAN) architecture, IEEE 802.11 standards, and Wi-Fi technologies from legacy generations to Wi-Fi 7.
 
-## Topics Covered
+The objective of this repository is to build a comprehensive technical reference for networking learners, aspiring Wi-Fi engineers, and wireless testing professionals.
 
-- Networking Fundamentals
-- WLAN Fundamentals and Architecture
-- WLAN Testing Concepts
-- Legacy Wi-Fi Standards (802.11, 802.11b, 802.11a and 802.11g)
-- Wi-Fi 4 (802.11n)
-- Wi-Fi 5 (802.11ac)
-- Wi-Fi 6 and Wi-Fi 6E (802.11ax)
-- Wi-Fi 7 (802.11be)
-- Wireless Security
+## Documentation
 
+| 01  | Networking Fundamentals            | Core networking concepts, protocols, and network architecture      | [View PDF](Networking_fundamentals.pdf) |
+| 02  | WLAN Fundamentals and Architecture | WLAN components, architecture, connectivity, security, and roaming | [View PDF](WLAN_Fundamentals_and_Architecture.pdf) |
 
-## Purpose
+## Upcoming Modules
 
-This repository serves as a technical reference and knowledge base for understanding the evolution of Wi-Fi technologies, wireless networking concepts, IEEE 802.11 standards, and WLAN testing methodologies.
+- IP Addressing and Subnetting
+- Routing and Switching
+- Legacy IEEE 802.11 Standards
+- Wi-Fi 4, Wi-Fi 5, Wi-Fi 6 and Wi-Fi 6E
+- Wi-Fi 7
+- WLAN Testing and Troubleshooting
 
-The documentation is organized progressively, from legacy wireless standards to the latest Wi-Fi generations.
+## Scope of This Repository
+
+Topics covered throughout this documentation series include:
+
+- Computer Networking Fundamentals
+- Wireless LAN Architecture
+- IEEE 802.11 Standards
+- Wi-Fi Technologies and Generations
+- Wireless Security and Authentication
+- WLAN Connectivity and Roaming
+- Wireless Testing and Troubleshooting
+- Wireshark Packet Analysis
+
+## Disclaimer
+
+This repository is an independent technical learning and documentation project. The content is intended for educational and knowledge-sharing purposes.
