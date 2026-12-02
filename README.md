@@ -4,15 +4,16 @@ A technical knowledge repository covering wireless networking, WLAN fundamentals
 
 ## Topics Covered
 
+- Networking Fundamentals
+- WLAN Fundamentals and Architecture
+- WLAN Testing Concepts
 - Legacy Wi-Fi Standards (802.11, 802.11b, 802.11a and 802.11g)
 - Wi-Fi 4 (802.11n)
 - Wi-Fi 5 (802.11ac)
 - Wi-Fi 6 and Wi-Fi 6E (802.11ax)
 - Wi-Fi 7 (802.11be)
-- WLAN Fundamentals and Architecture
 - Wireless Security
-- Networking Fundamentals
-- WLAN Testing Concepts
+
 
 ## Purpose
 
