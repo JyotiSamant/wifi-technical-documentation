@@ -11,12 +11,10 @@ The objective of this repository is to build a comprehensive technical reference
 
 ## Upcoming Modules
 
-- IP Addressing and Subnetting
-- Routing and Switching
 - Legacy IEEE 802.11 Standards
 - Wi-Fi 4, Wi-Fi 5, Wi-Fi 6 and Wi-Fi 6E
 - Wi-Fi 7
-- WLAN Testing and Troubleshooting
+- Wi-Fi Secutiy
 
 ## Scope of This Repository
 
